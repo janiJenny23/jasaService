@@ -33,7 +33,7 @@ if (contactForm) {
         }
         
         // Create WhatsApp message
-        const phoneNumber = '62812345678'; // Ganti dengan nomor WhatsApp Anda
+        const phoneNumber = '6285283003849'; // Ganti dengan nomor WhatsApp Anda
         const whatsappMessage = `Halo ProCool AC Service,%0ANama: ${name}%0AEmail: ${email}%0ANo. Telp: ${phone}%0APermasalahan: ${message}`;
         const whatsappUrl = `https://wa.me/${phoneNumber}?text=${whatsappMessage}`;
         
